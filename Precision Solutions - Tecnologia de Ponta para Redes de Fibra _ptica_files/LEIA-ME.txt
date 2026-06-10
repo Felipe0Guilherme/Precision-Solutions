@@ -1,0 +1,3 @@
+Copie as duas pastas deste ZIP por cima das pastas do seu site, substituindo os arquivos existentes. Depois abra a página com Ctrl+F5.
+
+Correção incluída: filtros do catálogo, clique em Ver detalhes, modal com especificações e fotos, link do carrossel da home para produtos.html?produto=...
